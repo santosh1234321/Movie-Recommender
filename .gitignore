@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pkl
+# Private: your TMDB API key
+.streamlit/secrets.toml
